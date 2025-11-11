@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Promociones | Hana Cafetería</title>
+</head>
+<body>
+    
+  <header>
+    <nav>
+      <ul>
+          <li><a class="colormenu" href="index.html">Home</a></li>
+          <li><a class="colormenu" href="productos.html">Productos</a></li>
+          <li><a class="colormenu" href="nosotros.html">Nosotros</a></li>
+          <li><a class="colormenu" href="contacto.html">Contacto</a></li>
+          <li><a class="colormenu" href="promociones.html">Promociones</a></li>
+        </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Promociones Interactivas</h1>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+      Calculá tus promociones y descubrí cuánto podés ahorrar en Hana.  
+      Seleccioná un producto, cantidad y promoción para ver el total con descuento.
+    </p>
+
+    <section class="img-row">
+      <div class="card">
+        <img src="img/50_off.png" alt="avocado toast">
+        <h4>Promoción N°1</h4>
+        <p class="texto_parrafo">Llevá 2 productos y obtené <strong>50% en el segundo</strong>.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/3x2.png" alt="yogurt bowl">
+        <h4>Promoción N°2</h4>
+        <p class="texto_parrafo">Comprá 3 productos y pagá solo 2 (<strong>3x2</strong>).</p>
+      </div>
+    </section>
+
+    <section class="img-row">
+      <div class="card">
+        <img src="img/10_off.png" alt="croissant paris">
+        <h4>Promoción N°3</h4>
+        <p class="texto_parrafo">Obtené <strong>10% de descuento</strong> en compras superiores a $30.000.</p>
+      </div>
+
+      <div class="card">
+        <img src="img/suma_aprovecha.png" alt="torta kit kat">
+        <h4>Promoción N°4</h4>
+        <p class="texto_parrafo">¡Sumá tus favoritos y aprovechá los beneficios del mes!</p>
+      </div>
+    </section>
+
+    <section class="form-section" style="margin:50px auto; text-align:center;">
+      <h2>Calculá tu descuento</h2>
+      <form id="promoForm" style="display:flex; flex-direction:column; align-items:center; gap:15px; max-width:400px; margin:auto;">
+        
+        <label for="producto">Seleccioná un producto:</label>
+        <select id="producto" required>
+          <option value="">-- Elegir producto --</option>
+          <option value="9000">Avocado Toast - $9000</option>
+          <option value="10000">Yogurt Bowl - $10000</option>
+          <option value="6500">Croissant - $6500</option>
+          <option value="11500">Sándwich Ibérico - $11500</option>
+          <option value="9500">Torta Franui - $9500</option>
+          <option value="9500">Torta KitKat - $9500</option>
+          <option value="5500">Torta Franui - $5500</option>
+          <option value="4500">Torta KitKat - $4500</option>
+          <option value="8500">Torta Franui - $8500</option>
+          <option value="4500">Torta KitKat - $4500</option>
+        </select>
+
+        <label for="cantidad">Cantidad:</label>
+        <input type="number" id="cantidad" min="1" value="1" required>
+
+        <label for="promocion">Tipo de promoción:</label>
+        <select id="promocion" required>
+          <option value="">-- Elegir promoción --</option>
+          <option value="50segundo">50% en el segundo producto</option>
+          <option value="3x2">3x2 en productos seleccionados</option>
+          <option value="10descuento">10% de descuento por compras mayores a $30.000</option>
+        </select>
+
+        <button type="submit" class="btn">Calcular Total</button>
+      </form>
+
+      <div id="resultado" style="margin-top:25px;">
+        <h3>Resultado:</h3>
+        <p id="total-sin-desc">Total sin descuento: $0</p>
+        <p id="descuento">Descuento: $0</p>
+        <p id="total-final" style="font-weight:bold;">Total final: $0</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-col">
+        <h3>☕ Hana</h3>
+        <p>Café de especialidad que conecta culturas y sabores únicos.</p>
+        <div class="footer-redes">
+          <ul><img src="img/logo_facebook.png" alt="Logo facebook"></ul>
+          <ul><img src="img/logo_instagram.png" alt="Logo instagram"></ul>
+          <ul><img src="img/logo_twitter.png" alt="Logo twitter"></ul>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Menú</h4>
+        <ul>
+          <li>Espresso</li>
+          <li>Cappuccino</li>
+          <li>Latte</li>
+          <li>Cold Brew</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>📍 Avellaneda 263, Ramos Mejía</li>
+          <li>📞 +54 911 28820182</li>
+          <li>✉️ hola@hanacafe.com</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Lunes - Viernes: 7:00 - 22:00</li>
+          <li>Sábado: 8:00 - 23:00</li>
+          <li>Domingo: 8:00 - 21:00</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-copy">
+      © 2025 Hana Café. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
